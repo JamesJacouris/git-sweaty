@@ -18998,6 +18998,51 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21151798086",
       "year": 2026
+    },
+    {
+      "date": "2026-11-30",
+      "hour": 17,
+      "name": "Afternoon Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21228901729",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-30",
+      "hour": 19,
+      "name": "Evening Football (Soccer)",
+      "subtype": "Workout",
+      "type": "Workout",
+      "url": "https://www.strava.com/activities/21228901758",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-01",
+      "hour": 18,
+      "name": "Evening Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21228901722",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-02",
+      "hour": 18,
+      "name": "Evening Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21228901721",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-04",
+      "hour": 17,
+      "name": "Afternoon Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21228902048",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -35514,6 +35559,42 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 2369.0
+        },
+        "2026-11-30": {
+          "activity_ids": [
+            "21228901729"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2634.0
+        },
+        "2026-12-01": {
+          "activity_ids": [
+            "21228901722"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3399.0
+        },
+        "2026-12-02": {
+          "activity_ids": [
+            "21228901721"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3431.0
+        },
+        "2026-12-04": {
+          "activity_ids": [
+            "21228902048"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2877.0
         }
       },
       "Workout": {
@@ -35580,6 +35661,15 @@
           "distance": 3833.1,
           "elevation_gain": 0.0,
           "moving_time": 2166.0
+        },
+        "2026-11-30": {
+          "activity_ids": [
+            "21228901758"
+          ],
+          "count": 1,
+          "distance": 3064.6,
+          "elevation_gain": 0.0,
+          "moving_time": 1629.0
         }
       },
       "Yoga": {
@@ -36109,7 +36199,7 @@
       }
     }
   },
-  "generated_at": "2026-12-04T12:50:09.714956+00:00",
+  "generated_at": "2026-12-05T00:19:57.296247+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/100675368",
   "repo": "JamesJacouris/git-sweaty",
