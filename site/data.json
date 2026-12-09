@@ -19088,6 +19088,15 @@
       "type": "Yoga",
       "url": "https://www.strava.com/activities/21265199960",
       "year": 2026
+    },
+    {
+      "date": "2026-12-09",
+      "hour": 12,
+      "name": "Lunch Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21285548036",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -34934,6 +34943,15 @@
           "distance": 14021.0,
           "elevation_gain": 215.0,
           "moving_time": 4525.0
+        },
+        "2026-12-09": {
+          "activity_ids": [
+            "21285548036"
+          ],
+          "count": 1,
+          "distance": 10212.6,
+          "elevation_gain": 20.0,
+          "moving_time": 3008.0
         }
       },
       "StandUpPaddling": {
@@ -36289,7 +36307,7 @@
       }
     }
   },
-  "generated_at": "2026-12-09T02:58:36.645688+00:00",
+  "generated_at": "2026-12-09T19:32:21.089173+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/100675368",
   "repo": "JamesJacouris/git-sweaty",
