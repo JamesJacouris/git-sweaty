@@ -27623,5 +27623,31 @@
     "start_date_local": "2026-12-11T07:00:51Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-11",
+    "distance": 6812.1,
+    "elevation_gain": 24.0,
+    "id": "21319594837",
+    "moving_time": 2034.0,
+    "name": "Lunch Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-11T12:29:14Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 73489.3,
+    "elevation_gain": 609.0,
+    "id": "21319729356",
+    "moving_time": 9932.0,
+    "name": "RP with Lacey",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-12T09:58:00Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
