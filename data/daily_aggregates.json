@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T03:40:00.851040+00:00",
+  "generated_at": "2026-12-25T12:45:42.395568+00:00",
   "years": {
     "2019": {
       "Workout": {
@@ -15898,6 +15898,15 @@
           "distance": 5845.7,
           "elevation_gain": 22.0,
           "moving_time": 1906.0
+        },
+        "2026-12-25": {
+          "activity_ids": [
+            "21463004733"
+          ],
+          "count": 1,
+          "distance": 6247.5,
+          "elevation_gain": 74.0,
+          "moving_time": 2068.0
         }
       },
       "StandUpPaddling": {
