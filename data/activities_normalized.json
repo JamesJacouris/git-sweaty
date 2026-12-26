@@ -27818,5 +27818,31 @@
     "start_date_local": "2026-12-25T11:19:26Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-26",
+    "distance": 8954.6,
+    "elevation_gain": 144.0,
+    "id": "21473231180",
+    "moving_time": 2912.0,
+    "name": "Morning Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-26T10:56:31Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-26",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21476586204",
+    "moving_time": 2577.0,
+    "name": "Afternoon Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-26T17:11:43Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]

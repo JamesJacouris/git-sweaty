@@ -19259,6 +19259,24 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21463004733",
       "year": 2026
+    },
+    {
+      "date": "2026-12-26",
+      "hour": 10,
+      "name": "Morning Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21473231180",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-26",
+      "hour": 17,
+      "name": "Afternoon Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21476586204",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -35168,6 +35186,15 @@
           "distance": 6247.5,
           "elevation_gain": 74.0,
           "moving_time": 2068.0
+        },
+        "2026-12-26": {
+          "activity_ids": [
+            "21473231180"
+          ],
+          "count": 1,
+          "distance": 8954.6,
+          "elevation_gain": 144.0,
+          "moving_time": 2912.0
         }
       },
       "StandUpPaddling": {
@@ -36009,6 +36036,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 4837.0
+        },
+        "2026-12-26": {
+          "activity_ids": [
+            "21476586204"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2577.0
         }
       },
       "Workout": {
@@ -36631,7 +36667,7 @@
       }
     }
   },
-  "generated_at": "2026-12-26T12:01:20.920977+00:00",
+  "generated_at": "2026-12-26T21:10:11.463037+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/100675368",
   "repo": "JamesJacouris/git-sweaty",
