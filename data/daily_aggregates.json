@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T03:56:02.196323+00:00",
+  "generated_at": "2026-12-30T13:17:23.879191+00:00",
   "years": {
     "2019": {
       "Workout": {
@@ -15925,6 +15925,15 @@
           "distance": 13675.7,
           "elevation_gain": 200.0,
           "moving_time": 4365.0
+        },
+        "2026-12-30": {
+          "activity_ids": [
+            "21520689665"
+          ],
+          "count": 1,
+          "distance": 6478.3,
+          "elevation_gain": 78.0,
+          "moving_time": 2125.0
         }
       },
       "StandUpPaddling": {
@@ -16784,6 +16793,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 2170.0
+        },
+        "2026-12-30": {
+          "activity_ids": [
+            "21521426099"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2757.0
         }
       },
       "Workout": {
