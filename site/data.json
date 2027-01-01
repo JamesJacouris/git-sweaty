@@ -19322,6 +19322,24 @@
       "type": "WeightTraining",
       "url": "https://www.strava.com/activities/21531704244",
       "year": 2026
+    },
+    {
+      "date": "2027-01-01",
+      "hour": 14,
+      "name": "Afternoon Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21545753004",
+      "year": 2027
+    },
+    {
+      "date": "2027-01-01",
+      "hour": 19,
+      "name": "Evening Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21548789494",
+      "year": 2027
     }
   ],
   "aggregates": {
@@ -36755,9 +36773,23 @@
           "moving_time": 1053.0
         }
       }
+    },
+    "2027": {
+      "WeightTraining": {
+        "2027-01-01": {
+          "activity_ids": [
+            "21545753004",
+            "21548789494"
+          ],
+          "count": 2,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3698.0
+        }
+      }
     }
   },
-  "generated_at": "2027-01-01T14:03:54.482812+00:00",
+  "generated_at": "2027-01-01T22:58:27.624447+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/100675368",
   "repo": "JamesJacouris/git-sweaty",
